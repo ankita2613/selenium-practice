@@ -44,17 +44,12 @@ Java 25, Playwright for Java, TestNG, Maven, Page Object Model
 ## Selenium vs Playwright: what I measured
 | Measure | Selenium | Playwright |
 |---|---|---|
-<<<<<<< HEAD
 | Time, full run | 39.57 s (12 tests) | 27.2 s (10 tests) |
 | Time, smoke run | 29.63 s (3 tests) | 19.7 s (2 tests) |
 | Wait code in page classes | Explicit waits needed | None (auto-wait) |
 | Failure evidence | Screenshot | Trace with steps, screenshots, network |
 | Browser popup problem | Needed a workaround | Not needed |
-=======
-| Time, full run | 39.57 s | 27.2 s (10 tests) |
-| Time, smoke run | 29.63 s | 19.7 s (2 tests) |
-| Wait code in page classes | Explicit waits needed | None |
-| Failure evidence | Screenshot | Trace with steps, screenshots, network |
+
 
 ## What I learned
 My first version launched a new browser for every test and took 45.2 s.
