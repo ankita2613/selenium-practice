@@ -41,7 +41,6 @@ Java 25, Playwright for Java, TestNG, Maven, Page Object Model
 - No explicit waits (Playwright auto-waits)
 - Smoke and regression groups
 - Trace saved automatically when a test fails (open at trace.playwright.dev)
->>>>>>> e6328fa (Add comparison table and Playwright link)
 
 ## Selenium vs Playwright: what I measured
 | Measure | Selenium | Playwright |
@@ -61,4 +60,3 @@ Java 25, Playwright for Java, TestNG, Maven, Page Object Model
 ## What I learned
 My first version launched a new browser for every test and took 45.2 s.
 Launching the browser once per class, with a fresh context per test, cut the full run to 27.2 s.
->>>>>>> e6328fa (Add comparison table and Playwright link)
