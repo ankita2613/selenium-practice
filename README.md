@@ -25,7 +25,6 @@ Java 25, Playwright for Java, TestNG, Maven, Page Object Model
 ## What is tested
 - Login: valid user, wrong password, and 7 data-driven invalid cases
 - Checkout: add two items, check the cart, complete the order
->>>>>>> e6328fa (Add comparison table and Playwright link)
 
 ## How to run
 - All tests: `mvn clean test`
