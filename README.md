@@ -13,7 +13,7 @@ Java 25, Selenium WebDriver, TestNG, Maven, Page Object Model
 - Login (valid, invalid, locked-out user, 7 data-driven negative cases)
 - Cart (adding items, cart contents)
 - Checkout (full purchase journey)
-=======
+
 # Playwright Practice: Sauce Demo Test Automation
 
 UI tests for https://www.saucedemo.com written with Playwright for Java.
